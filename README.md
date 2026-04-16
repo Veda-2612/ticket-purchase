@@ -24,12 +24,12 @@ This project implements a cinema `TicketService` that validates purchase request
 
 ## Project Structure
 
-- `src/main/java/com/dwp/interview/pairtest/TicketService.java`
-- `src/main/java/com/dwp/interview/pairtest/TicketServiceImpl.java`
-- `src/main/java/com/dwp/interview/pairtest/domain/TicketTypeRequest.java`
-- `src/main/java/com/dwp/interview/pairtest/exception/InvalidPurchaseException.java`
+- `src/main/java/com/dwp/interview/ticketservice/TicketService.java`
+- `src/main/java/com/dwp/interview/ticketservice/TicketServiceImpl.java`
+- `src/main/java/com/dwp/interview/ticketservice/domain/TicketTypeRequest.java`
+- `src/main/java/com/dwp/interview/ticketservice/exception/InvalidPurchaseException.java`
 - `src/main/java/com/dwp/interview/thirdparty/...`
-- `src/test/java/com/dwp/interview/pairtest/TicketServiceImplTest.java`
+- `src/test/java/com/dwp/interview/ticketservice/TicketServiceImplTest.java`
 
 ## Running Tests
 

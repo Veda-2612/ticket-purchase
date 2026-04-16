@@ -1,6 +1,6 @@
 # Ticket Service
 
-This project implements a cinema `TicketService` that validates purchase requests, calculates payment totals, and reserves the correct number of seats.
+This project implements a `TicketService` that validates purchase requests, calculates payment totals, and reserves the correct number of seats.
 
 ## Business Rules Enforced
 
